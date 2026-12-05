@@ -178298,9 +178298,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -178330,9 +178330,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -178433,9 +178433,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -178468,9 +178468,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -178501,9 +178501,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -178537,9 +178537,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -178565,9 +178565,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -178596,9 +178596,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -178629,9 +178629,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -178659,9 +178659,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -178691,12 +178691,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -178757,9 +178757,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -178796,9 +178796,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -178826,9 +178826,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -178855,12 +178855,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -178888,9 +178888,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -178918,9 +178918,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -178956,12 +178956,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -178999,12 +178999,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "eye_models_epdat",
+      "eye_models_crdt",
       "eye_models_edat",
-      "eye_models_crdt"
+      "eye_models_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Ophthalmic AI",
     "score": 2,
@@ -179030,9 +179030,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179064,9 +179064,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -179099,12 +179099,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -179131,9 +179131,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179161,9 +179161,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179196,9 +179196,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -179235,9 +179235,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -179268,9 +179268,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179296,9 +179296,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -179334,9 +179334,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -179365,9 +179365,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179397,12 +179397,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -179432,12 +179432,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179465,9 +179465,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179498,9 +179498,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -179528,12 +179528,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -179562,9 +179562,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179593,9 +179593,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179627,9 +179627,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -179661,9 +179661,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179691,9 +179691,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179721,9 +179721,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179752,12 +179752,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179785,9 +179785,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179814,9 +179814,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179848,9 +179848,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -179883,9 +179883,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179913,9 +179913,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179947,9 +179947,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -179990,9 +179990,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -180019,9 +180019,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -180054,9 +180054,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -180091,9 +180091,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -180123,12 +180123,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical Agent",
     "score": 3,
@@ -180158,12 +180158,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -180197,9 +180197,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -180232,9 +180232,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -180267,9 +180267,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -180302,9 +180302,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -180337,9 +180337,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -180365,9 +180365,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -180396,9 +180396,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -180426,9 +180426,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -180456,9 +180456,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -180492,9 +180492,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -180529,9 +180529,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -180563,9 +180563,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -180597,9 +180597,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -180626,9 +180626,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -180669,9 +180669,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -180702,9 +180702,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -180736,9 +180736,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -180765,9 +180765,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -180797,9 +180797,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -180856,9 +180856,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -180897,9 +180897,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -180929,9 +180929,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -180959,12 +180959,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -181000,9 +181000,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -181034,9 +181034,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -181070,9 +181070,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -181101,12 +181101,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -181144,12 +181144,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -181181,9 +181181,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -181218,9 +181218,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -181249,9 +181249,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -181287,9 +181287,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -181327,9 +181327,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -181356,12 +181356,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -181403,9 +181403,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Ophthalmic AI",
     "score": 2,
@@ -181437,9 +181437,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -181466,9 +181466,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -181500,9 +181500,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -181591,9 +181591,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -181631,9 +181631,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -181670,9 +181670,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -181702,9 +181702,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -181730,9 +181730,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -181763,9 +181763,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -181792,9 +181792,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -181822,12 +181822,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -181867,12 +181867,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
-      "medical_models_edat",
-      "medical_models_crdt",
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat",
+      "medical_models_crdt",
+      "medical_models_edat",
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -181917,9 +181917,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -181953,9 +181953,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -181989,9 +181989,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_epdat",
+      "medical_models_crdt",
       "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -182086,8 +182086,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -182117,8 +182117,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -182153,8 +182153,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -182181,8 +182181,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -182247,8 +182247,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -182275,8 +182275,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -182306,10 +182306,10 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical Agent",
     "score": 3,
@@ -182341,8 +182341,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -182372,8 +182372,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -182403,8 +182403,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -182435,8 +182435,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -182470,8 +182470,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -182499,8 +182499,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -182543,8 +182543,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -182574,8 +182574,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -182605,8 +182605,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -182638,8 +182638,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -182684,10 +182684,10 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -182719,8 +182719,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -182747,8 +182747,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -182780,8 +182780,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -182812,8 +182812,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -182846,8 +182846,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -182882,8 +182882,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -182915,8 +182915,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -182947,8 +182947,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -182983,8 +182983,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -183013,12 +183013,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt",
-      "eye_models_edat",
-      "eye_models_crdt",
+      "eye_agents_crdt",
       "eye_agents_edat",
-      "eye_agents_crdt"
+      "eye_models_crdt",
+      "eye_models_edat",
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Ophthalmic AI",
     "score": 1,
@@ -183066,8 +183066,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -183095,8 +183095,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -183126,8 +183126,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -183154,8 +183154,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Ophthalmic AI",
     "score": 1,
@@ -183187,8 +183187,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -183218,8 +183218,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -183250,8 +183250,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -183280,8 +183280,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -183313,8 +183313,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -183349,8 +183349,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -183379,8 +183379,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -183408,8 +183408,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -183441,8 +183441,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -183469,8 +183469,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -183499,8 +183499,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -183532,8 +183532,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -183560,10 +183560,10 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt",
+      "eye_models_crdt",
       "eye_models_edat",
-      "eye_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Ophthalmic AI",
     "score": 2,
@@ -183603,8 +183603,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -183646,8 +183646,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -183678,8 +183678,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -183718,8 +183718,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -183755,8 +183755,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -183791,10 +183791,10 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -183827,10 +183827,10 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical Agent",
     "score": 3,
@@ -183859,8 +183859,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -183916,10 +183916,10 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -183969,8 +183969,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -184002,8 +184002,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -184039,8 +184039,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -184070,8 +184070,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -184101,8 +184101,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -184133,8 +184133,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -184165,10 +184165,10 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -184197,8 +184197,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -184224,8 +184224,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -184257,8 +184257,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -184290,10 +184290,10 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -184322,10 +184322,10 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt",
+      "eye_models_crdt",
       "eye_models_edat",
-      "eye_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Ophthalmic AI",
     "score": 2,
@@ -184354,10 +184354,10 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -184389,8 +184389,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -184423,8 +184423,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -184467,8 +184467,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -184499,8 +184499,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -184528,8 +184528,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -184565,8 +184565,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -184595,8 +184595,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -184625,10 +184625,10 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -184662,8 +184662,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -184693,8 +184693,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -184722,8 +184722,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -184755,10 +184755,10 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -184792,10 +184792,10 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt",
+      "eye_agents_crdt",
       "eye_agents_edat",
-      "eye_agents_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Ophthalmic AI",
     "score": 2,
@@ -184827,8 +184827,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -184865,8 +184865,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -184898,8 +184898,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -184936,8 +184936,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -184970,8 +184970,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -185033,8 +185033,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -185066,8 +185066,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -185093,8 +185093,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -185124,8 +185124,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -185152,8 +185152,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -185179,8 +185179,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -185207,8 +185207,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -185238,8 +185238,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -185274,8 +185274,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -185307,8 +185307,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -185353,8 +185353,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -185388,8 +185388,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -185421,8 +185421,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -185448,8 +185448,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -185475,10 +185475,10 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -185511,8 +185511,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_models_edat",
-      "medical_models_crdt"
+      "medical_models_crdt",
+      "medical_models_edat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -185575,9 +185575,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -185608,9 +185608,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -185642,9 +185642,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat"
     ],
     "domain": "Medical Agent",
     "score": 3,
@@ -185675,9 +185675,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_agents_epdat",
+      "medical_agents_crdt",
       "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_epdat"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -185785,12 +185785,12 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_agents_epdat",
-      "medical_agents_edat",
-      "medical_agents_crdt",
-      "eye_agents_epdat",
+      "eye_agents_crdt",
       "eye_agents_edat",
-      "eye_agents_crdt"
+      "eye_agents_epdat",
+      "medical_agents_crdt",
+      "medical_agents_edat",
+      "medical_agents_epdat"
     ],
     "domain": "Ophthalmic AI",
     "score": 2,
@@ -185821,8 +185821,8 @@
       "pubmed"
     ],
     "matched_queries": [
-      "medical_agents_edat",
-      "medical_agents_crdt"
+      "medical_agents_crdt",
+      "medical_agents_edat"
     ],
     "domain": "Medical Agent",
     "score": 3,
@@ -185857,9 +185857,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "eye_agents_epdat",
+      "eye_agents_crdt",
       "eye_agents_edat",
-      "eye_agents_crdt"
+      "eye_agents_epdat"
     ],
     "domain": "Ophthalmic AI",
     "score": 1,
@@ -185889,9 +185889,9 @@
       "pubmed"
     ],
     "matched_queries": [
-      "eye_agents_epdat",
+      "eye_agents_crdt",
       "eye_agents_edat",
-      "eye_agents_crdt"
+      "eye_agents_epdat"
     ],
     "domain": "Ophthalmic AI",
     "score": 1,
@@ -186019,10 +186019,10 @@
       "arxiv"
     ],
     "matched_queries": [
-      "medical_models_submitted",
-      "medical_models_updated",
       "medical_agents_submitted",
-      "medical_agents_updated"
+      "medical_agents_updated",
+      "medical_models_submitted",
+      "medical_models_updated"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -186156,10 +186156,10 @@
       "arxiv"
     ],
     "matched_queries": [
-      "medical_models_submitted",
-      "medical_models_updated",
       "eye_models_submitted",
-      "eye_models_updated"
+      "eye_models_updated",
+      "medical_models_submitted",
+      "medical_models_updated"
     ],
     "domain": "Ophthalmic Agent",
     "score": 3,
@@ -186299,10 +186299,10 @@
       "arxiv"
     ],
     "matched_queries": [
-      "medical_models_submitted",
-      "medical_models_updated",
       "medical_agents_submitted",
-      "medical_agents_updated"
+      "medical_agents_updated",
+      "medical_models_submitted",
+      "medical_models_updated"
     ],
     "domain": "Medical AI",
     "score": 2,
@@ -186426,10 +186426,10 @@
       "arxiv"
     ],
     "matched_queries": [
-      "medical_models_submitted",
-      "medical_models_updated",
       "medical_agents_submitted",
-      "medical_agents_updated"
+      "medical_agents_updated",
+      "medical_models_submitted",
+      "medical_models_updated"
     ],
     "domain": "Medical Agent",
     "score": 2,
@@ -186592,8 +186592,8 @@
       "arxiv"
     ],
     "matched_queries": [
-      "medical_models_updated",
-      "medical_agents_updated"
+      "medical_agents_updated",
+      "medical_models_updated"
     ],
     "domain": "Medical AI",
     "score": 1,
@@ -187219,5 +187219,1364 @@
     "score": 1,
     "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
     "first_seen": "2026-12-05T00:02:55+00:00"
+  },
+  "doi:10.1186/s12859-026-06719-2": {
+    "title": "Enhancing QSAR-based prediction of acetylcholinesterase inhibitors via RA-SMOGN data augmentation and explainable machine learning.",
+    "abstract": "One of the critical therapeutic targets for symptomatic therapy is acetylcholinesterase (AChE), and the discovery of potent inhibitors is a high priority. The Quantitative Structure-Activity Relationship (QSAR) model is a helpful computatio…",
+    "authors": [
+      "Ingy Ghanem",
+      "Sarah M Ayyad",
+      "Khaled M Fouad",
+      "Mahmoud M Saafan"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140072/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43140072",
+    "doi": "10.1186/s12859-026-06719-2",
+    "updated": "",
+    "venue": "BMC bioinformatics",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1007/s43390-026-01598-2": {
+    "title": "A multi-center machine learning model and web-based risk calculator to predict unplanned return to the operating room in growth-friendly early-onset scoliosis patients.",
+    "abstract": "Unplanned return to the operating room (UPROR) is the dominant complication of growth-friendly surgery for early-onset scoliosis (EOS) with variable, multifactorial risk. We aimed to develop and deploy a multi-center machine learning model …",
+    "authors": [
+      "Brett R Lullo",
+      "Patrick J Cahill",
+      "John M Flynn",
+      "Paul D Sponseller",
+      "Mark A Erickson",
+      "Amer F Samdani",
+      "John T Smith",
+      "Jason B Anari"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140031/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43140031",
+    "doi": "10.1007/s43390-026-01598-2",
+    "updated": "",
+    "venue": "Spine deformity",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1007/s40263-026-01348-y": {
+    "title": "Why do Antiseizure Medications Differ in Clinical Efficacy in Patients with Focal Epilepsy?",
+    "abstract": "Antiseizure medications (ASMs) remain the cornerstone of epilepsy treatment. Because they suppress seizures without modifying the underlying disease course, most people with epilepsy require long-term, if not lifelong, therapy. Although mul…",
+    "authors": [
+      "Wolfgang Löscher",
+      "Pavel Klein",
+      "Jacqueline A French",
+      "Patrick Kwan"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140012/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43140012",
+    "doi": "10.1007/s40263-026-01348-y",
+    "updated": "",
+    "venue": "CNS drugs",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1007/s13187-026-03058-x": {
+    "title": "AI Is Not a Nurse: Teaching Patients to Use Artificial Intelligence Safely During Cancer Care.",
+    "abstract": "Generative artificial intelligence (AI) is changing how patients with cancer seek and understand health information. Conversational tools such as ChatGPT offer immediate explanations of diagnoses, treatments, and self-care concerns, but the…",
+    "authors": [
+      "Wanich Suksatan"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139989/",
+    "published": "2026-12-05",
+    "source": "pubmed",
+    "source_id": "43139989",
+    "doi": "10.1007/s13187-026-03058-x",
+    "updated": "",
+    "venue": "Journal of cancer education : the official journal of the American Association for Cancer Education",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 1,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1007/s10103-026-05123-9": {
+    "title": "The application of blood serum Fourier transform infrared (FTIR) spectroscopy for the identification of colorectal cancer.",
+    "abstract": "Colorectal cancer (CRC) poses a substantial public health challenge, highlighting the need for advancements in early diagnostic techniques. This study utilized Fourier transform infrared (FTIR) spectroscopy to perform a multivariate analysi…",
+    "authors": [
+      "Wanli Yang",
+      "Nan Pang",
+      "Jia Shi",
+      "Wei Zhang",
+      "Jin Han",
+      "Ao Song",
+      "Chao Yang",
+      "Jun Leng",
+      "Degao Zhang"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139956/",
+    "published": "2026-12-05",
+    "source": "pubmed",
+    "source_id": "43139956",
+    "doi": "10.1007/s10103-026-05123-9",
+    "updated": "",
+    "venue": "Lasers in medical science",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 1,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1007/s00417-026-07643-0": {
+    "title": "Clinical characteristics of diffuse-trickling macular atrophy in Japanese patients: overlap with extensive macular atrophy with pseudodrusen-like appearance (EMAP).",
+    "abstract": "To characterize the clinical and electrophysiologic features of macular atrophy with a fundus autofluorescence (FAF) phenotype resembling diffuse-trickling geographic atrophy and extensive macular atrophy with pseudodrusen-like appearance (…",
+    "authors": [
+      "Yutaka Kato",
+      "Hirohiko Kawashima",
+      "Ryunosuke Nagashima",
+      "Kumiko Kato",
+      "Mineo Kondo",
+      "Kazushige Tsunoda",
+      "Tetsuju Sekiryu"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139955/",
+    "published": "2026-12-05",
+    "source": "pubmed",
+    "source_id": "43139955",
+    "doi": "10.1007/s00417-026-07643-0",
+    "updated": "",
+    "venue": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt",
+      "eye_agents_epdat",
+      "eye_agents_edat",
+      "eye_agents_crdt"
+    ],
+    "domain": "Ophthalmic AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1007/s00381-026-07534-z": {
+    "title": "The iceberg under the curve: a systematic review of machine learning performance and bias in pediatric traumatic brain injury.",
+    "abstract": "Machine learning (ML) is increasingly studied in pediatric traumatic brain injury (pTBI), but strong reported performance may mask methodological weaknesses that undermine clinical confidence. This systematic review examined the clinical ta…",
+    "authors": [
+      "Yahya H Khormi",
+      "Mohamed Elkallaf",
+      "Kirollus Abdallah",
+      "Mostafa M E Atteya"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139944/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43139944",
+    "doi": "10.1007/s00381-026-07534-z",
+    "updated": "",
+    "venue": "Child's nervous system : ChNS : official journal of the International Society for Pediatric Neurosurgery",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1038/s41433-026-04991-3": {
+    "title": "Multimodal retinal imaging identifies a persistent microvascular phenotype in repaired aortic coarctation: an oculomics study.",
+    "abstract": "Multimodal retinal imaging provides non-invasive access to the systemic microvasculature and has emerged as a promising oculomics tool for cardiovascular risk assessment. Repaired aortic coarctation (AoCo) represents a model of early-life p…",
+    "authors": [
+      "Rita Anjos",
+      "Rui Anjos",
+      "Susana Cordeiro",
+      "João Rato",
+      "Nuno Rodrigues Alves",
+      "Cristina Ferreira",
+      "Bruno Quendera",
+      "Paulo Gouveia",
+      "Liliana Caldeira",
+      "Pedro Serrasqueiro",
+      "Tânia Melo",
+      "Luís Abegão Pinto",
+      "Ângela Carneiro"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139845/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43139845",
+    "doi": "10.1038/s41433-026-04991-3",
+    "updated": "",
+    "venue": "Eye (London, England)",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt",
+      "eye_agents_epdat",
+      "eye_agents_edat",
+      "eye_agents_crdt"
+    ],
+    "domain": "Ophthalmic AI",
+    "score": 1,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1038/s43856-026-02010-w": {
+    "title": "Multi-omics-derived heart failure endotypes predict clinical heart failure progression.",
+    "abstract": "Heart failure (HF) is a heterogeneous clinical syndrome with complex pathophysiology involving multi-level molecular alterations. Existing clinical classifications of HF lack the resolution to capture the transition from asymptomatic to sym…",
+    "authors": [
+      "Ekaterina E Esenkova",
+      "Thomas Koeck",
+      "Raissa Lerner",
+      "Dhanwin Baker",
+      "Felix S Rausch",
+      "Katrin I Bauer",
+      "Maximilian Nuber",
+      "Giorgio Valentini",
+      "Laura Bindila",
+      "Philipp S Wild",
+      "Elena Casiraghi",
+      "Elisa Araldi"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139809/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43139809",
+    "doi": "10.1038/s43856-026-02010-w",
+    "updated": "",
+    "venue": "Communications medicine",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 1,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1016/j.ijom.2026.11.017": {
+    "title": "Comparative diagnostic accuracy of large language models and oral and maxillofacial surgery specialists: a balanced, blinded vignette study.",
+    "abstract": "Accurate diagnosis is fundamental to safe and effective oral and maxillofacial surgical practice, yet diagnostic reasoning is complex and subject to variability. Recent advances in artificial intelligence, particularly large language models…",
+    "authors": [
+      "A Jain"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139737/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43139737",
+    "doi": "10.1016/j.ijom.2026.11.017",
+    "updated": "",
+    "venue": "International journal of oral and maxillofacial surgery",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt",
+      "medical_agents_epdat",
+      "medical_agents_edat",
+      "medical_agents_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1136/bmjopen-2026-126405": {
+    "title": "Capacity building for the ethical use and governance of artificial intelligence in health across Africa: a scoping review of training initiatives and gaps.",
+    "abstract": "",
+    "authors": [
+      "Joseph Mwaka",
+      "Ronald Mulebeke",
+      "Racheal Dedibo",
+      "Jane Frank Nalubega",
+      "Collins Ankunda",
+      "Drake Musoki",
+      "Wandera Uthmaan Muluga",
+      "Jesca Nataliya",
+      "Justine Kirabo",
+      "Edrin Jjuuko",
+      "Yvonne Karamagi",
+      "Bella Imanzi",
+      "Sylvia Nabukenya"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139400/",
+    "published": "2026-12-02",
+    "source": "pubmed",
+    "source_id": "43139400",
+    "doi": "10.1136/bmjopen-2026-126405",
+    "updated": "",
+    "venue": "BMJ open",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 1,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1055/a-3022-3251": {
+    "title": "Pathway to Burnout in Healthcare.",
+    "abstract": "Clinician burnout remains a major threat to care quality, patient safety, and clinician well-being. Workload, fatigue, and burden are frequently discussed as contributors to burnout; yet these concepts are often conflated. This conceptual a…",
+    "authors": [
+      "Mustafa Ozkaynak",
+      "Bonnie Adrian",
+      "Ashley Hughes",
+      "Amy Yu"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139356/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43139356",
+    "doi": "10.1055/a-3022-3251",
+    "updated": "",
+    "venue": "Applied clinical informatics",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical Agent",
+    "score": 3,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1016/j.ijpharm.2026.127744": {
+    "title": "Pharmaceutical nanocrystals for biopharmaceutics classification system (BCS) class II and IV drugs: A critical review of formulation strategies, clinical translation, and regulatory challenges.",
+    "abstract": "Lack of aqueous solubility is one of the biggest hurdles for the development and oral delivery of many drug candidates. Pharmaceutical nanocrystals are crystalline drug particles that are in the nanometer size range, have no carrier, can en…",
+    "authors": [
+      "Krishna Patel",
+      "Manisha Lalan",
+      "Jitendra Patel"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139292/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43139292",
+    "doi": "10.1016/j.ijpharm.2026.127744",
+    "updated": "",
+    "venue": "International journal of pharmaceutics",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1016/j.chest.2026.11.032": {
+    "title": "Integrating polygenic risk scores, quantitative CT metrics, and clinical risk factors for machine learning-based detection of chronic obstructive pulmonary disease.",
+    "abstract": "Chronic obstructive pulmonary disease (COPD) is a heterogeneous disease characterised by airflow obstruction and persistent respiratory symptoms. Cigarette smoking is the primary COPD risk factor; however, genetic susceptibility and other e…",
+    "authors": [
+      "Roan E Zaied",
+      "Joyce John",
+      "Catriona Miller",
+      "Kelly Burrowes",
+      "Ahmed A Mohamed",
+      "Matthew Moll",
+      "Michael H Cho",
+      "Eric A Hoffman",
+      "Surya P Bhatt",
+      "Merryn Tawhai",
+      "Justin M O'Sullivan"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139271/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43139271",
+    "doi": "10.1016/j.chest.2026.11.032",
+    "updated": "",
+    "venue": "Chest",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 1,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1016/j.chest.2026.11.031": {
+    "title": "Time-updated Next-day Prediction of Major Bleeding During Early Extracorporeal Membrane Oxygenation: A Multicenter Cohort Study.",
+    "abstract": "Hemorrhagic complications remain a leading cause of mortality in patients receiving extracorporeal membrane oxygenation (ECMO), with most bleeding events occurring within the first week of support. Can machine learning models using time-upd…",
+    "authors": [
+      "Yutaro Fuse",
+      "Daisuke Kasugai",
+      "Shingo Kazama",
+      "Taka-Aki Kato",
+      "Akira Kawauchi",
+      "Naoki Watanabe",
+      "Ryuta Yamagishi",
+      "Hiroki Kojima",
+      "Ryoma Hasegawa",
+      "Sadanori Shimizu",
+      "Yuki Hayashi",
+      "Tomohiro Oda",
+      "Koki Tsuyuzaki",
+      "Eiryo Kawakami"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139270/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43139270",
+    "doi": "10.1016/j.chest.2026.11.031",
+    "updated": "",
+    "venue": "Chest",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1016/j.joca.2026.11.014": {
+    "title": "Osteoarthritis Year In Review 2026: Rehabilitation and outcomes.",
+    "abstract": "This Year in Review summarizes recent research on non-pharmacological and non-surgical rehabilitation interventions for osteoarthritis (OA) affecting any joint. We searched three databases (MEDLINE, EMBASE, and CINAHL) between 1 March 2025 …",
+    "authors": [
+      "Xingrun Mao",
+      "Zezhang Wang",
+      "Shiyan He",
+      "Hongchen He",
+      "Yonglin Su",
+      "Quan Wei",
+      "Chengqi He",
+      "Travis Haber",
+      "Siyi Zhu"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139199/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43139199",
+    "doi": "10.1016/j.joca.2026.11.014",
+    "updated": "",
+    "venue": "Osteoarthritis and cartilage",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1016/j.mimet.2026.107798": {
+    "title": "The role of artificial intelligence in clinical microbiology: Advancing microbial diagnosis, enhancing accuracy, and addressing challenges.",
+    "abstract": "Artificial intelligence (AI) has emerged as a promising adjunct to clinical microbiology; however, the methodological robustness, generalizability, and clinical utility of AI-assisted diagnostic approaches remain incompletely established. T…",
+    "authors": [
+      "Hamed Eraghieh Farahani",
+      "Maryam Pourhajibagher",
+      "Abbas Bahador"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139180/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43139180",
+    "doi": "10.1016/j.mimet.2026.107798",
+    "updated": "",
+    "venue": "Journal of microbiological methods",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1053/j.gastro.2026.11.020": {
+    "title": "Management of irritable bowel syndrome.",
+    "abstract": "Irritable bowel syndrome (IBS) is a common disorder of gut-brain interaction, with an estimated global prevalence of 8.9% based on Rome V criteria. Management is directed toward symptom relief and is best delivered using a personalized, mul…",
+    "authors": [
+      "Tom van Gils",
+      "Lin Chang",
+      "Magnus Simrén",
+      "Andrea S Shin"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139144/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43139144",
+    "doi": "10.1053/j.gastro.2026.11.020",
+    "updated": "",
+    "venue": "Gastroenterology",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 1,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1016/j.radonc.2026.111892": {
+    "title": "Multimodal deep neural network for predicting post-SBRT recurrence in early-stage NSCLC integrating heterogeneous features for personalized treatment.",
+    "abstract": "Disease recurrence is a major cause of mortality among patients with early-stage non-small cell lung cancer (NSCLC) treated with Stereotactic Body Radiation Therapy (SBRT), yet accurate prediction remains challenging. This study aimed to de…",
+    "authors": [
+      "Kaushik Halder",
+      "Michael D Mix",
+      "Rihan Podder",
+      "Tithi Biswas",
+      "Jeffrey A Bogart",
+      "Tarun Podder"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139138/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43139138",
+    "doi": "10.1016/j.radonc.2026.111892",
+    "updated": "",
+    "venue": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1016/j.xcrm.2026.103195": {
+    "title": "Tongue coating metabolites as a tool for the diagnosis of gastric cancer: A large-scale, multicenter prospective study.",
+    "abstract": "Metabolomics has immense potential for discovering biomarkers for the clinical diagnosis of gastric cancer (GC). Previous studies have shown that the changes in metabolites and microbiota within the oral microenvironment are closely related…",
+    "authors": [
+      "Libin Pan",
+      "Jing Zhao",
+      "Lingbin Du",
+      "Zhiyuan Xu",
+      "Luo Fang",
+      "Yanan Wang",
+      "Yubo Ma",
+      "Ling Zuo",
+      "Huangwei Lei",
+      "Xiaodong Chen",
+      "Weiyang He",
+      "Jiancheng Sun",
+      "Xiaolei Chen",
+      "Guoliang Zheng",
+      "Zhichao Zheng",
+      "Junwei Fang",
+      "Bingfeng Qiu",
+      "Xiaoliang Wang",
+      "Lijuan Xiang",
+      "Zaisheng Ye",
+      "Luchuan Chen",
+      "Can Hu",
+      "Shengjie Zhang",
+      "Bo Zhang",
+      "Haibo Cheng",
+      "Yanfei Zheng",
+      "Xiangdong Cheng",
+      "Li Yuan"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139029/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43139029",
+    "doi": "10.1016/j.xcrm.2026.103195",
+    "updated": "",
+    "venue": "Cell reports. Medicine",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1016/j.ijmedinf.2026.106829": {
+    "title": "Performance of a novel prediction tool for severity of coronary artery lesions in Kawasaki disease: A multicenter study.",
+    "abstract": "Coronary artery lesions (CALs) are the most severe complication of Kawasaki disease (KD). Current prognostic tools have limited ability to stratify CAL severity in children with KD. We aimed to develop and externally validate an AI-driven b…",
+    "authors": [
+      "Zhiyuan Liu",
+      "Yidan Zhang",
+      "Miao Hou",
+      "Ling Sun",
+      "Wanping Zhou",
+      "Ye Chen",
+      "Bo Wang",
+      "Yunjia Tang",
+      "Xuan Li",
+      "Mengying Zuo",
+      "Jiajia Tan",
+      "Yongmao Xu",
+      "Qin Shen",
+      "Sheng Zhao",
+      "Xiaobi Huang",
+      "Panpan Liu",
+      "Mingyang Zhang",
+      "Yinghao Wang",
+      "Haitao Lv",
+      "Zhe Wang",
+      "Shuhui Wang"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43138834/",
+    "published": "2026-12-01",
+    "source": "pubmed",
+    "source_id": "43138834",
+    "doi": "10.1016/j.ijmedinf.2026.106829",
+    "updated": "",
+    "venue": "International journal of medical informatics",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1016/j.jacadv.2026.103579": {
+    "title": "Evolving Role of Artificial Intelligence for CCTA-Based Detection of Coronary Artery Ischemia.",
+    "abstract": "Recent evidence has shown that revascularization therapy based on functional imaging may not improve prognosis, whereas preventive medical therapy guided by coronary computed tomography (CT) angiography (CCTA) does. Traditional computationa…",
+    "authors": [
+      "Nisha Hosadurg",
+      "Sophie H M Cramer",
+      "Victor Y Cheng",
+      "Maros Ferencik",
+      "Dinesh K Kalra",
+      "Todd C Villines",
+      "Nick S Nurmohamed"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43138742/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43138742",
+    "doi": "10.1016/j.jacadv.2026.103579",
+    "updated": "",
+    "venue": "JACC. Advances",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.1093/jamia/ocag199": {
+    "title": "Toward a national framework for AI literacy in healthcare: multi-stakeholder insights, maturity-model gaps, and a proposed readiness survey.",
+    "abstract": "To present the rationale for a national AI literacy roadmap in healthcare and a scalable survey to guide its development. This perspective was informed by a multi-phase, qualitative, consensus-based process involving webinars, a national co…",
+    "authors": [
+      "Steven Labkoff",
+      "Chris Dymek",
+      "Danielle Hunt",
+      "Kayleigh-Ann Clegg",
+      "Osaretin Otagho",
+      "William B Lober",
+      "Ava Homiar",
+      "Yuri Quintana"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43138643/",
+    "published": "2026-12-04",
+    "source": "pubmed",
+    "source_id": "43138643",
+    "doi": "10.1093/jamia/ocag199",
+    "updated": "",
+    "venue": "Journal of the American Medical Informatics Association : JAMIA",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_epdat",
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:09+00:00"
+  },
+  "doi:10.5694/mja2.70351": {
+    "title": "Preparing the Current and Future Clinical Workforce for AI: A Call to Action.",
+    "abstract": "Artificial intelligence (AI)-enabled applications are being increasingly deployed in Australian hospitals and clinics, and consumer-facing health advice chatbots are proliferating. Current and future clinicians must be trained in using AI t…",
+    "authors": [
+      "Ian A Scott",
+      "Samantha T Robertson",
+      "Imogen Mitchell",
+      "Leanna Woods",
+      "Anton van der Vegt"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140306/",
+    "published": "2026-12-01",
+    "source": "pubmed",
+    "source_id": "43140306",
+    "doi": "10.5694/mja2.70351",
+    "updated": "",
+    "venue": "The Medical journal of Australia",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 1,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:16+00:00"
+  },
+  "doi:10.1186/s13049-026-01701-6": {
+    "title": "Triple innovations in acute critical illness management: integrating AI early warning, precision biomarkers, and telemedicine.",
+    "abstract": "Emergency medicine, as a critical component of the modern healthcare system, is tasked with the rapid diagnosis and treatment of patients with acute critical illnesses and time-sensitive medical emergencies. However, traditional emergency m…",
+    "authors": [
+      "Rui Liu",
+      "Junlong Wang"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140161/",
+    "published": "2026-09-14",
+    "source": "pubmed",
+    "source_id": "43140161",
+    "doi": "10.1186/s13049-026-01701-6",
+    "updated": "",
+    "venue": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:16+00:00"
+  },
+  "doi:10.1186/s12909-026-10390-9": {
+    "title": "Typology of learning styles in medical students: a systematic review of 33 countries.",
+    "abstract": "Understanding students' learning styles is crucial for guiding the teaching-learning process according to their individual needs and preferences, and for creating effective pedagogical situations. Therefore, this systematic review aimed to …",
+    "authors": [
+      "Somayeh Rajabzadeh",
+      "Seyyed Mohsen Azizi",
+      "Mehdi Arzani Shamsabadi",
+      "Masoud Shahabian",
+      "Meysam Siyah Mansoory"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140145/",
+    "published": "2026-09-16",
+    "source": "pubmed",
+    "source_id": "43140145",
+    "doi": "10.1186/s12909-026-10390-9",
+    "updated": "",
+    "venue": "BMC medical education",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:16+00:00"
+  },
+  "doi:10.1186/s12912-026-05167-w": {
+    "title": "Experiences and challenges of clinical nursing staff using generative AI to support clinical research: a qualitative study.",
+    "abstract": "Generative artificial intelligence (GenAI) is increasingly integrated into nursing research. However, existing studies predominantly focus on education or treat nurse researchers homogeneously, overlooking frontline nurses' specific experie…",
+    "authors": [
+      "Wenbo Qiao",
+      "Xinyue Xiang"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140127/",
+    "published": "2026-09-11",
+    "source": "pubmed",
+    "source_id": "43140127",
+    "doi": "10.1186/s12912-026-05167-w",
+    "updated": "",
+    "venue": "BMC nursing",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 1,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:16+00:00"
+  },
+  "doi:10.1186/s12909-026-10358-9": {
+    "title": "Building early career pathways in AI and medicine: a six-year pilot evaluation of the EDIT AI program.",
+    "abstract": "Artificial intelligence (AI) is rapidly reshaping biomedical research and clinical medicine, including cancer diagnostics, therapeutics, and healthcare delivery. Maximizing its translational impact will require a workforce capable not only …",
+    "authors": [
+      "Joshua J Levy",
+      "Benjamin B Mattern",
+      "Benjamin D Koziol",
+      "Moses O Addai",
+      "Chaehyun Lee",
+      "Art Robinson",
+      "Sean Pietrowicz",
+      "Steven Fiering",
+      "Oluwatoyin A Asojo",
+      "Darrah Kuratani",
+      "Katherine Isokawa",
+      "Patrick Patterson",
+      "Stephen Freedland",
+      "Jane C Figueiredo",
+      "V Lynn Foster-Johnson",
+      "Louis J Vaickus",
+      "Matthew S Hayden"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140117/",
+    "published": "2026-09-16",
+    "source": "pubmed",
+    "source_id": "43140117",
+    "doi": "10.1186/s12909-026-10358-9",
+    "updated": "",
+    "venue": "BMC medical education",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:16+00:00"
+  },
+  "doi:10.1186/s12909-026-10388-3": {
+    "title": "ChatGPT use, perceived usefulness, and self-reported clinical reasoning among undergraduate nursing students in Uganda: a cross-sectional study.",
+    "abstract": "Generative artificial intelligence is increasingly used in health-professions education, yet multi-university evidence from African nursing programmes remains limited. This study examined patterns of ChatGPT use, perceived usefulness, and t…",
+    "authors": [
+      "Grace Afam",
+      "Afam Uzorka"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140106/",
+    "published": "2026-09-15",
+    "source": "pubmed",
+    "source_id": "43140106",
+    "doi": "10.1186/s12909-026-10388-3",
+    "updated": "",
+    "venue": "BMC medical education",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_edat",
+      "medical_models_crdt",
+      "medical_agents_edat",
+      "medical_agents_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 1,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:16+00:00"
+  },
+  "doi:10.1186/s10194-026-02506-9": {
+    "title": "Edge-centric functional diversity alterations and associated transcriptomic profiles of pain and vertigo in the migraine spectrum.",
+    "abstract": "The migraine spectrum exhibits substantial clinical heterogeneity, encompassing pain-dominant, vertigo-dominant, and pain-vertigo overlapping manifestations, as represented here by migraine without aura (MwoA), a clinically defined adult ve…",
+    "authors": [
+      "Shuo Zhu",
+      "Liang Dong",
+      "Ruonan Zhang",
+      "Jingbo Zhang",
+      "Tong Zhu",
+      "Jing Min",
+      "Taocui Yan",
+      "Yuhang Yang",
+      "Yin Liu",
+      "Xumeng Zhu",
+      "Xiangqian He",
+      "Du Lei",
+      "Ge Tan"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140055/",
+    "published": "2026-09-14",
+    "source": "pubmed",
+    "source_id": "43140055",
+    "doi": "10.1186/s10194-026-02506-9",
+    "updated": "",
+    "venue": "The journal of headache and pain",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 1,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:16+00:00"
+  },
+  "doi:10.1038/s43856-026-01798-x": {
+    "title": "Pipeline for Interpretable Survival Analysis (PISA) providing multiple complexity accuracy trade-off models.",
+    "abstract": "Accurate time-to-event prediction is central to clinical research, guiding prognosis, treatment decisions, and resource allocation. For survival analysis models to be relevant in healthcare, accuracy and interpretability are critical: predi…",
+    "authors": [
+      "Thalea Schlender",
+      "Catharina J A Romme",
+      "Yvette M van der Linden",
+      "Luc R C W van Lonkhuijzen",
+      "Peter A N Bosman",
+      "Tanja Alderliesten"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139806/",
+    "published": "2026-07-27",
+    "source": "pubmed",
+    "source_id": "43139806",
+    "doi": "10.1038/s43856-026-01798-x",
+    "updated": "",
+    "venue": "Communications medicine",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:16+00:00"
+  },
+  "doi:10.1002/rcs.70262": {
+    "title": "PATH-RECT: Mutation-Based Software Verification of a Longitudinal Cognitive Architecture for Treatment-Pathway Reasoning Under Uncertainty in Rectal Cancer.",
+    "abstract": "Rectal-cancer AI must integrate evidence, multimodal observations, treatment sequencing, operative planning, and longitudinal learning without converting prediction or research outputs into unjustified treatment authority. PATH-RECT v0.24.1…",
+    "authors": [
+      "Igor Monsellato"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139769/",
+    "published": "2026-12-01",
+    "source": "pubmed",
+    "source_id": "43139769",
+    "doi": "10.1002/rcs.70262",
+    "updated": "",
+    "venue": "The international journal of medical robotics + computer assisted surgery : MRCAS",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_edat",
+      "medical_models_crdt",
+      "medical_agents_edat",
+      "medical_agents_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:16+00:00"
+  },
+  "doi:10.1002/rcs.70265": {
+    "title": "Domain-Adaptive SAM With Auxiliary Prompt for Robot-Assisted ESD Segmentation.",
+    "abstract": "Endoscopic submucosal dissection (ESD) is a minimally invasive technique for early gastrointestinal cancer. Intraoperative computer vision can localise instruments and dissection zones, providing real-time navigation and mitigating risks su…",
+    "authors": [
+      "Tianjun Yang",
+      "Yaru Ma",
+      "Yuying Liu",
+      "Feng Luo",
+      "Xingfeng Xu",
+      "Xin Chen",
+      "Siyang Zuo"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139664/",
+    "published": "2026-12-01",
+    "source": "pubmed",
+    "source_id": "43139664",
+    "doi": "10.1002/rcs.70265",
+    "updated": "",
+    "venue": "The international journal of medical robotics + computer assisted surgery : MRCAS",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 1,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:16+00:00"
+  },
+  "doi:10.1016/j.rbmo.2026.106081": {
+    "title": "Artificial intelligence using static and time-lapse embryo images: a review of the current state and applications for embryo transfer outcome prediction.",
+    "abstract": "Artificial intelligence (AI) applied to embryo imaging is used increasingly to support clinical decision-making in assisted reproductive technology, with models trained on static two-dimensional (2D) images, and time-lapse imaging (TLI) pro…",
+    "authors": [
+      "Claudia G Durbin",
+      "Jillian Pecoriello",
+      "Caroline McCaffery",
+      "David Fenyö",
+      "Jennifer Blakemore",
+      "James Grifo"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43138953/",
+    "published": "2026-11-20",
+    "source": "pubmed",
+    "source_id": "43138953",
+    "doi": "10.1016/j.rbmo.2026.106081",
+    "updated": "",
+    "venue": "Reproductive biomedicine online",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:16+00:00"
+  },
+  "doi:10.1016/j.artmed.2026.103567": {
+    "title": "Multimodal classification of coordination impairments from 2D videos using Video Swin Transformer.",
+    "abstract": "Coordination impairments, including developmental coordination disorder (DCD) and early-onset ataxia (EOA), are difficult to differentiate because their motor phenotypes overlap. We investigated the feasibility of classifying EOA, DCD, and …",
+    "authors": [
+      "Wei Tang",
+      "Peter M A van Ooijen",
+      "Deborah A Sival",
+      "Natasha M Maurits"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43138839/",
+    "published": "2026-11-26",
+    "source": "pubmed",
+    "source_id": "43138839",
+    "doi": "10.1016/j.artmed.2026.103567",
+    "updated": "",
+    "venue": "Artificial intelligence in medicine",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 1,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:16+00:00"
+  },
+  "doi:10.1016/j.media.2026.104410": {
+    "title": "uniGradICON: A generalizable and transferable foundation model for medical image registration.",
+    "abstract": "Conventional medical image registration methods directly optimize transformation parameters for an image pair, providing broad applicability. In contrast, recent deep learning-based registration methods, while highly efficient and accurate,…",
+    "authors": [
+      "Lin Tian",
+      "Hastings Greer",
+      "Başar Demir",
+      "Roland Kwitt",
+      "François-Xavier Vialard",
+      "Raúl San José Estépar",
+      "Sylvain Bouix",
+      "Richard Rushmore",
+      "Matthew S Rosen",
+      "Juan Eugenio Iglesias",
+      "Marc Niethammer"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43138667/",
+    "published": "2026-11-26",
+    "source": "pubmed",
+    "source_id": "43138667",
+    "doi": "10.1016/j.media.2026.104410",
+    "updated": "",
+    "venue": "Medical image analysis",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_edat",
+      "medical_models_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:16+00:00"
+  },
+  "doi:10.3928/01484834-20261001-01": {
+    "title": "Rethinking Assessment Validity in the Age of Generative AI: The Reasoning Visibility Model.",
+    "abstract": "Generative artificial intelligence (AI) and large language models (LLM) can produce polished clinical writing without demonstrating nursing students' clinical reasoning, weakening the validity of written assignments as evidence of competenc…",
+    "authors": [
+      "Raymond Zakhari"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43138649/",
+    "published": "2026-12-08",
+    "source": "pubmed",
+    "source_id": "43138649",
+    "doi": "10.3928/01484834-20261001-01",
+    "updated": "",
+    "venue": "The Journal of nursing education",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_models_edat",
+      "medical_models_crdt",
+      "medical_agents_edat",
+      "medical_agents_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 1,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:16+00:00"
+  },
+  "doi:10.1007/s10916-026-02497-9": {
+    "title": "OncoClaim: an Expert-Informed LLM-based Clinical Decision Support System for Chemotherapeutic Agent Coverage Decisions.",
+    "abstract": "Anticancer drug reimbursement assessment requires clinical interpretation and explicit application of coverage rules. We developed OncoClaim, a locally executed system combining expert-informed procedures, open-weight large language models …",
+    "authors": [
+      "Sihyeon Lee",
+      "Minsu Kang",
+      "Jinwook Seo",
+      "Hyunjoo Song",
+      "Namyoung Park",
+      "Kwangrok Jung",
+      "Jaihwan Kim",
+      "Jin-Hyeok Hwang",
+      "Bohyoung Kim",
+      "Jong-Chan Lee"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139994/",
+    "published": "2026-12-05",
+    "source": "pubmed",
+    "source_id": "43139994",
+    "doi": "10.1007/s10916-026-02497-9",
+    "updated": "",
+    "venue": "Journal of medical systems",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "medical_agents_epdat",
+      "medical_agents_edat",
+      "medical_agents_crdt"
+    ],
+    "domain": "Medical AI",
+    "score": 2,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:45+00:00"
+  },
+  "doi:10.1007/s00417-026-07637-y": {
+    "title": "Correlation between cone photoreceptor density and outer retinal layer thicknesses in intermediate age-related macular degeneration.",
+    "abstract": "To investigate the correlation between cone photoreceptor density and outer retinal layer thicknesses in clinically unremarkable regions of eyes with intermediate age-related macular degeneration (AMD). Retrospective study. Ten eyes from se…",
+    "authors": [
+      "Yu-Chien Chung",
+      "Xiaolin Wang",
+      "Giulia Corradetti",
+      "Mai Alhelaly",
+      "Sandro De Zanet",
+      "Catia Fortunato",
+      "Stefanos Apostopolopoulos",
+      "Carlos Ciller",
+      "Yi-Wei Kao",
+      "Muneeswar G Nittala",
+      "Ceren Soylu",
+      "Shinichiro Chujo",
+      "Rouzbeh Abbasgholizadeh",
+      "Alberto Quarta",
+      "Hyun Duck Kwak",
+      "Raiyna Rattu",
+      "Swetha B Velaga",
+      "Yuhua Zhang",
+      "SriniVas R Sadda"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139953/",
+    "published": "2026-12-05",
+    "source": "pubmed",
+    "source_id": "43139953",
+    "doi": "10.1007/s00417-026-07637-y",
+    "updated": "",
+    "venue": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+    "review_status": "peer_reviewed",
+    "version": "",
+    "sources": [
+      "pubmed"
+    ],
+    "matched_queries": [
+      "eye_models_epdat",
+      "eye_models_edat",
+      "eye_models_crdt"
+    ],
+    "domain": "Ophthalmic AI",
+    "score": 1,
+    "rationale": "Keyword candidate only; requires reading and human/AI evidence verification",
+    "first_seen": "2026-12-05T23:24:56+00:00"
   }
 }
