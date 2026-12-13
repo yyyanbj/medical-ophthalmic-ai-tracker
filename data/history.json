@@ -1,6 +1,14 @@
 [
   {
     "date_la": "2026-12-12",
+    "run_at_utc": "2026-12-13T07:01:05+00:00",
+    "complete": false,
+    "new_count": 133,
+    "queries_completed": 101,
+    "queries_attempted": 108
+  },
+  {
+    "date_la": "2026-12-12",
     "run_at_utc": "2026-12-12T08:56:20+00:00",
     "complete": false,
     "new_count": 192,
